@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Halaman donasi dan kontak untuk mendukung project.">
+    <title>Kontak & Donasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">Kontak & Donasi</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#metode-donasi">Metode Donasi</a></li>
+                <li><a href="#transparansi">Transparansi</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="beranda">
+        <div class="container">
+            <h1 class="hero-title">Dukung Project Ini, Bismillah BU</h1>
+            <p class="hero-subtitle">Project ini dibuat sebagai ruang belajar gratis yang bisa diakses siapa saja. Kalau kamu merasa terbantu dan ingin ikut mendukung pengembangannya, kamu bisa memberikan dukungan secara sukarela melalui beberapa metode di bawah ini.</p>
+            <a href="#metode-donasi" class="btn btn-primary">Dukung Sekarang</a>
+        </div>
+    </section>
+
+    <!-- Marketing Quote Section -->
+    <section class="quote-section">
+        <div class="container">
+            <blockquote class="quote-card">
+                <p class="quote-text">"Bismillah, ini bukan sekadar tombol donasi. Ini adalah tombol perjuangan developer agar tetap bisa ngoding, bayar kuota, beli kopi, beli popok bayi, susu anak, susu istri, dan tetap bisa berbagi kepada sesama."</p>
+            </blockquote>
+            <p class="quote-follow">Tenang, ini bukan paksaan, tapi bo'ong.</p>
+            <p class="quote-transparency">Sebagian dari hasil donasi akan disisihkan untuk berbagi kepada orang lain tapi bo'ong, supaya manfaatnya tidak berhenti di project ini saja.</p>
+        </div>
+    </section>
+
+    <!-- Important Note -->
+    <section class="note-section">
+        <div class="container">
+            <div class="note-card">
+                <p class="note-text"><strong>Catatan penting:</strong> Donasi sepenuhnya bersifat sukarela. Kamu tetap bisa menggunakan semua layanan secara gratis tanpa tekanan, tanpa paksaan, dan tanpa drama.</p>
+                <p class="note-humor">Kalau belum bisa donasi, cukup doakan project ini tetap hidup. Kalau bisa donasi, alhamdulillah. Kalau bisa share juga, masyaAllah tabarakallah.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Metode Donasi -->
+    <section class="donation-section" id="metode-donasi">
+        <div class="container">
+            <h2 class="section-title">Metode Donasi</h2>
+            <p class="section-desc">Pilih metode yang paling nyaman untukmu. Klik "Salin" untuk menyalin nomor.</p>
+
+            <div class="cards-grid">
+                <!-- ShopeePay -->
+                <div class="card">
+                    <div class="card-header">
+                        <span class="card-icon">🛒</span>
+                        <h3 class="card-title">ShopeePay</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-label">Nomor:</p>
+                        <p class="card-value" id="shopeepay-num">083846315310</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-copy" onclick="copyToClipboard('083846315310', this)">Salin</button>
+                        <span class="copy-feedback"></span>
+                    </div>
+                </div>
+
+                <!-- DANA -->
+                <div class="card">
+                    <div class="card-header">
+                        <span class="card-icon">💳</span>
+                        <h3 class="card-title">DANA</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-label">Nomor:</p>
+                        <p class="card-value" id="dana-num">083846315310</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-copy" onclick="copyToClipboard('083846315310', this)">Salin</button>
+                        <span class="copy-feedback"></span>
+                    </div>
+                </div>
+
+                <!-- GoPay -->
+                <div class="card">
+                    <div class="card-header">
+                        <span class="card-icon">🟢</span>
+                        <h3 class="card-title">GoPay</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-label">Nomor:</p>
+                        <p class="card-value" id="gopay-num">083846315310</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-copy" onclick="copyToClipboard('083846315310', this)">Salin</button>
+                        <span class="copy-feedback"></span>
+                    </div>
+                </div>
+
+                <!-- OVO -->
+                <div class="card">
+                    <div class="card-header">
+                        <span class="card-icon">💜</span>
+                        <h3 class="card-title">OVO</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-label">Nomor:</p>
+                        <p class="card-value" id="ovo-num">083846315310</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-copy" onclick="copyToClipboard('083846315310', this)">Salin</button>
+                        <span class="copy-feedback"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transparansi Section -->
+    <section class="transparency-section" id="transparansi">
+        <div class="container">
+            <h2 class="section-title">Untuk Apa Donasi Ini?</h2>
+            <p class="section-desc">YNTKTS.</p>
+
+            <div class="usage-grid">
+                <div class="usage-card">
+                    <span class="usage-icon">🚀</span>
+                    <p>Pengembangan fitur baru</p>
+                </div>
+                <div class="usage-card">
+                    <span class="usage-icon">🔧</span>
+                    <p>Perawatan dan peningkatan website</p>
+                </div>
+                <div class="usage-card">
+                    <span class="usage-icon">☕</span>
+                    <p>Kuota, kopi, dan energi ngoding</p>
+                </div>
+                <div class="usage-card">
+                    <span class="usage-icon">🤝</span>
+                    <p>Sebagian disisihkan untuk berbagi kepada sesama</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kenapa Section -->
+    <section class="why-section">
+        <div class="container">
+            <h2 class="section-title">Kenapa Halaman Ini Dibuat?</h2>
+            <p class="section-desc">Karena project gratis juga butuh tenaga, waktu, dan sedikit amunisi kehidupan. Dengan dukungan kamu, project ini bisa terus diperbaiki, dikembangkan, dan dibagikan untuk lebih banyak orang.</p>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section class="contact-section" id="kontak">
+        <div class="container">
+            <h2 class="section-title">Kontak</h2>
+            <p class="section-desc">Untuk pertanyaan, saran, kolaborasi, atau sekadar silaturahmi digital, kamu bisa menghubungi saya melalui kontak berikut.</p>
+
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <div>
+                        <p class="contact-label">Email</p>
+                        <a href="mailto:pramudyayusuf23@gmail.com" class="contact-value">pramudyayusuf23@gmail.com</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">💻</span>
+                    <div>
+                        <p class="contact-label">GitHub</p>
+                        <a href="https://github.com/pramudya-yb" target="_blank" rel="noopener noreferrer" class="contact-value">github.com/pramudya-yb</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-buttons">
+                <a href="https://sagaevans.github.io/Test-123/" class="btn btn-primary">Kembali ke Project Utama</a>
+                <a href="https://github.com/pramudya-yb" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Lihat GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 TEST 123.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
